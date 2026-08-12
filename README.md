@@ -34,7 +34,6 @@ The analysis uses four datasets:
 - Pandas
 - NumPy
 - Matplotlib
-- Jupyter Notebook
 - Google Trends data
 
 ## 🔍 Analysis
@@ -74,11 +73,11 @@ This analysis was used to identify the stronger potential market for virtual hom
 
 | Question | Result |
 |---|---|
-| Peak year for "workout" | **"2020"** |
-| Most popular COVID keyword | **"home_workout_worldwide"** |
-| Most popular current keyword | **"gym_workout_worldwide"** |
-| Highest-interest country | **United States"** |
-| Best home workout market | **"Philippines"** |
+| Peak year for "workout" | **2020** |
+| Most popular COVID keyword | **home_workout_worldwide** |
+| Most popular current keyword | **gym_workout_worldwide** |
+| Highest-interest country | **United States** |
+| Best home workout market | **Philippines** |
 
 ## 💡 Business Recommendation
 
@@ -91,4 +90,4 @@ Based on the Google Trends analysis, the results can help the fitness studio ide
 
 ## 🎓 Project Source
 
-This project was completed as part of a DataCamp project.
+This project was completed using DataCamp's coding environment as part of a DataCamp project.
